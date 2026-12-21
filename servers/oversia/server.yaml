@@ -1,0 +1,23 @@
+name: oversia
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: security
+  tags:
+    - security
+    - approvals
+    - human-in-the-loop
+    - payments
+    - remote
+about:
+  title: Oversia
+  description: Your AI asks you first. Holds purchases, sign-ups and payments made by your AI agent until you tap Yes or Stop on your phone.
+  icon: https://www.google.com/s2/favicons?domain=oversia.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://oversia.ai/mcp
+oauth:
+  - provider: oversia
+    secret: oversia.personal_access_token
+    env: OVERSIA_PERSONAL_ACCESS_TOKEN
